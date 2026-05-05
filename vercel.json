@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/(.*)",
-      "destination": "https://occupational-timmie-amanvshwakarmas-261d4981.koyeb.app/$1"
+      "destination": "https://mrn-bypass-bot.koyeb.app"
     }
   ]
 }
