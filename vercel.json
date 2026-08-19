@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/(.*)",
-      "destination": "https://mrn-bypassprotect-bot-mrn-officialx.koyeb.app/$1"
+      "destination": "https://mrn-universe-bypass-protect-bot.koyeb.app/$1"
     }
   ]
 }
